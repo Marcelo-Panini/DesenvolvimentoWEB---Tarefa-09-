@@ -1,0 +1,110 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start;  
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f0f2f5; 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+
+.container {
+  background: #ffffff;
+  width: 90%;
+  max-width: 600px;
+  margin-top: 60px; 
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+
+.form-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+input {
+  padding: 14px;
+  border: 2px solid #e1e4e8;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-titulo { flex: 1; }
+.input-texto { flex: 2; }
+
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+button:active { transform: scale(0.96); }
+
+.btn-add { background: #00b894; color: white; }
+.btn-save { background: #0984e3; color: white; }
+
+
+.btn-edit { 
+  background: #f1c40f; 
+  color: #2d3436; 
+  margin-right: 8px; 
+}
+
+.btn-delete { background: #ff7675; color: white; }
+.btn-cancel { background: #636e72; color: white; }
+
+/* 5. Itens da Lista */
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+.note-item {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-content strong {
+  display: block;
+  font-size: 1.2rem;
+  color: #2d3436;
+}
+
+.note-content span {
+  color: #636e72;
+}
